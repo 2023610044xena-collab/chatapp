@@ -1,0 +1,190 @@
+body {
+    font-family: 'Quicksand', 'Segoe UI', Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f8f5f0;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #fdf6ec;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.07);
+    overflow: hidden;
+    position: relative;
+}
+
+/* Header styling */
+.header {
+    background-color: #a38560;
+    color: #fdf6ec;
+    padding: 15px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.header h1 {
+    margin: 0;
+    font-family: 'Quicksand', 'Segoe UI', Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 2em;
+}
+
+.logout {
+    color: #f4efef;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: #8c7153;
+    transition: background-color 0.3s;
+}
+.logout:hover {
+    background-color: #a38560;
+}
+
+/* Chat box and messages */
+.chat-box {
+    display: block;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 320px;
+    height: 440px;
+    border-radius: 10px;
+    background-color: #fdf6ec;
+    box-shadow: 0 0 10px rgba(0,0,0,0.07);
+    overflow: hidden;
+}
+.chat-box-header {
+    background-color: #a38560;
+    color: #fdf6ec;
+    padding: 15px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.chat-box-header h2 {
+    margin: 0;
+    font-weight: 700;
+    font-family: 'Quicksand', 'Segoe UI', Arial, Helvetica, sans-serif;
+}
+.close-btn {
+    color: #f4efef;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+}
+.close-btn:hover {
+    background-color: rgba(255,255,255,0.3);
+    border-radius: 50%;
+}
+.chat-box-body {
+    padding: 24px 12px 10px 12px;
+    overflow-y: auto;
+    height: 65%;
+    background-color: #f8f5f0;
+}
+
+/* MESSAGES */
+.message {
+    padding: 8px 13px;
+    margin-bottom: 10px;
+    border-radius: 14px;
+    max-width: 70%;
+    font-family: 'Quicksand', 'Segoe UI', Arial, Helvetica, sans-serif;
+    font-size: 1.08em;
+    clear: both;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.04);
+    word-break: break-word;
+}
+.sent {
+    background-color: #e5cdbc;
+    float: right;
+    text-align: right;
+}
+.received {
+    background-color: #fff5e1;
+    float: left;
+    text-align: left;
+    border-left: 4px solid #c6a279;
+}
+.message strong {
+    font-weight: 700;
+    color: #a38560;
+    letter-spacing: 0.02em;
+}
+
+.chat-form {
+    padding: 13px 8px 13px 8px;
+    border-top: 1px solid #e7dbce;
+    background-color: #fbeee2;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    position: absolute;
+    bottom: 0;
+    width: calc(100% - 12px);
+    left: 0px;
+}
+#message {
+    padding: 10px;
+    margin-right: 10px;
+    border-radius: 7px;
+    border: 1px solid #e0d6c2;
+    width: 70%;
+    background: #fcf3e9;
+    color: #664b23;
+    font-family: inherit;
+}
+.chat-form button {
+    background-color: #a38560;
+    color: #fdf6ec;
+    border: none;
+    padding: 10px 22px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: background-color 0.2s;
+    font-family: inherit;
+}
+.chat-form button:hover {
+    background-color: #8c7153;
+}
+
+@media only screen and (max-width: 600px) {
+    .container { max-width: 100%; border-radius: 0; }
+    .header { border-bottom-left-radius: 0; border-bottom-right-radius: 0; }
+    .chat-box { width: calc(100% - 40px); left: 20px; right: auto; }
+    .chat-form { width: calc(100% - 20px); left: 20px; right: auto; }
+}
+
+.chat-box-body::-webkit-scrollbar { display: none; }
+
+.account-info {
+    padding: 20px;
+    background-color: #f8f5f0;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.welcome h2 { margin: 0; color: #6d513c; }
+.user-list ul { list-style-type: none; padding: 0; margin: 0; }
+.user-list ul li {
+    margin-bottom: 10px;
+    background-color: #fbeee2;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0 ,0,0,0.06);
+    transition: transform 0.3s ease-in-out;
+}
+.user-list ul li:hover {
+    transform: translate(-3px);
+    text-decoration: none;
+    color: #a38560;
+    padding: 15px;
+}
+.user-list ul li a:hover { background-color: #fff5e1; }
